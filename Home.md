@@ -1,0 +1,1 @@
+This wiki is for coordinating the development of ZPyWallet by listing bugs and features, the road map, caveats and other important notes inside the project.
